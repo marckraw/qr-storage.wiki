@@ -1,0 +1,1 @@
+This is mostly done with help of https://frontendmasters.com/courses/swift-ios/ course 
